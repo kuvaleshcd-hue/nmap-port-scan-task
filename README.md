@@ -56,7 +56,7 @@ Reconnaissance technique to find open ports and services — first step in an at
 Wireshark captures actual packets to verify Nmap results and analyze traffic in detail.
 
 ## Files
-- scan_results.txt — raw Nmap text output
+- scan_results.txt — raw Nmap text output.
 - scan_results.xml — XML format output
 - scan_results.html — HTML report
 - analyze.py — Python script to parse and analyze results.  
