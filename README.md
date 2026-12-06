@@ -31,7 +31,7 @@ Only 1 host was up: 192.0.0.2
 
 ## Interview Q&A
 
-**Q1: What is an open port?**
+**Q1: What is an open port?**. 
 A port actively accepting connections with a service listening on it.
 
 **Q2: How does Nmap perform a TCP SYN scan?**
