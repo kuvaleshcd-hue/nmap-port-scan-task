@@ -3,7 +3,7 @@
 ## Tool Used?
 Nmap 7.99 on macOS (Apple Silicon)
 
-## IP Range Scanned
+## IP Range Scanned.
 192.0.0.0/24
 
 ## Scan Command
